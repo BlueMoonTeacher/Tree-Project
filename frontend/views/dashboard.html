@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <base target="_top">
+    <title>Tree Project - 대시보드</title>
+    <!-- 우리의 공용 CSS 파일을 연결합니다 -->
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+    <div id="app-container">
+        <!-- 헤더 영역: 이제 ID를 붙여서 JavaScript가 데이터를 채울 수 있게 합니다. -->
+        <div id="header-info">
+            <div class="header-item date-time">
+                <div class="header-label">오늘 날짜</div>
+                <div class="header-value-box" id="today-date-display">...</div>
+            </div>
+            <div class="header-item credit-score">
+                <div class="header-label">⭐ 나의 신용등급</div>
+                <div class="header-value-box">
+                    <span class="score-value" id="credit-score-display">...</span>
+                </div>
+            </div>
+            <div class="header-item current-balance">
+                <div class="header-label">현재 보유 햇살</div>
+                <div class="header-value-box">
+                    <span class="balance-value" id="current-balance-display">...</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 메인 콘텐츠: 이름 부분도 ID를 붙여줍니다. -->
+        <div class="content-container">
+            <h2>☀️ <span class="highlight" id="student-name-display">...</span>님의 햇살 ☀️</h2>
+            <div class="dashboard-button-grid">
+                <!-- 공통 버튼들 -->
+                <button class="dashboard-button" id="bank-button"><span class="icon">🏦</span> 나무은행</button>
+                <button class="dashboard-button" id="spending-button"><span class="icon">🛒</span> 소비내역</button>
+                <button class="dashboard-button" id="penalty-button"><span class="icon">📜</span> 벌금내역</button>
+                <button class="dashboard-button" id="credit-button"><span class="icon">⭐</span> 신용등급</button>
+                <button class="dashboard-button" id="health-button"><span class="icon">🍎</span> 나의 건강</button>
+                
+                <!-- 역할별 버튼들: 처음엔 숨겨두고, JavaScript가 역할을 확인하고 보여줍니다. -->
+                <button class="dashboard-button hidden" id="meal-log-button"><span class="icon">✏️</span> 급식 기록</button>
+                <button class="dashboard-button hidden" id="national-tax-button"><span class="icon">🏛️</span> 국세청</button>
+                <button class="dashboard-button hidden" id="prosecution-button"><span class="icon">⚖️</span> 벌금 부과</button>
+                <button class="dashboard-button hidden" id="mart-manage-button"><span class="icon">🏪</span> 마트 관리</button>
+                <button class="dashboard-button hidden" id="stats-log-button"><span class="icon">📊</span> 제출 기록</button>
+            </div>
+            <button id="logout-button" class="action-button">로그아웃</button>
+        </div>
+    </div>
+
+    <!-- 대시보드 전용 JavaScript 파일을 연결합니다. -->
+    <script src="/js/dashboard.js"></script>
+</body>
+</html>

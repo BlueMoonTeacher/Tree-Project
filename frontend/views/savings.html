@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나무 - 햇살 저축하기</title>
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+    <!-- 헤더 영역 (js로 내용 채움) -->
+    <div id="header-container"></div>
+
+    <div class="content-container">
+        <button id="refresh-button" class="refresh-button" title="정보 새로고침">🔄</button>
+        <h2 id="savings-title">☀️ ...님의 햇살 저축하기 ☀️</h2>
+
+        <div class="product-selection-container">
+            <!-- 14일 예금 카드 -->
+            <div class="product-card" data-product-name="14일 예금" data-duration="14">
+                <div class="product-icon">🌱</div>
+                <h4>14일 단기예금</h4>
+                <p class="details">짧은 기간에 햇살을 쑥쑥!</p>
+                <p class="current-rate" id="rate-14day">예상 이율: -%</p>
+            </div>
+            <!-- 28일 예금 카드 -->
+            <div class="product-card" data-product-name="28일 예금" data-duration="28">
+                <div class="product-icon">🌳</div>
+                <h4>28일 장기예금</h4>
+                <p class="details">더 높은 이율로 풍성하게!</p>
+                <p class="current-rate" id="rate-28day">예상 이율: -%</p>
+            </div>
+        </div>
+        
+        <div class="deposit-section">
+            <h3>저축할 햇살 금액:</h3>
+            <div class="amount-control-container">
+                <button class="amount-button" id="decrease-amount" aria-label="금액 100 감소">-</button>
+                <input type="number" id="deposit-amount" value="100" min="100" step="100">
+                <button class="amount-button" id="increase-amount" aria-label="금액 100 증가">+</button>
+            </div>
+            <p class="amount-unit-info">(100 햇살 단위로 저축할 수 있어요)</p>
+            <p class="balance-info" id="balance-warning" style="display:none;">보유 햇살을 초과하여 저축할 수 없습니다.</p>
+            <p class="expected-maturity-amount" id="expected-maturity-display">상품을 선택하고 금액을 입력하세요.</p>
+        </div>
+
+        <p class="warning-text"><strong>[중요 안내]</strong><br>모든 예금 상품은 가입(신청) 시 중도해지가 불가능합니다.<br>신중하게 결정하여 신청해주세요.</p>
+
+        <div id="savings-apply-button-container">
+            <button id="apply-savings-button" class="action-button" disabled>상품을 선택해주세요</button>
+        </div>
+        <p id="savings-apply-status"></p>
+
+        <button id="back-to-bank" class="action-button" style="background-color: #6c757d;">은행으로 돌아가기</button>
+        <button id="logout-button" class="action-button logout-button">로그아웃</button>
+    </div>
+    
+    <script src="/js/savings.js"></script>
+</body>
+</html>

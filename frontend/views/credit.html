@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <base target="_top">
+    <title>Tree Project - 나의 신용 내역</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <!-- 차트 라이브러리를 불러옵니다 -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+</head>
+<body>
+    <div id="app-container">
+        <!-- 헤더 영역 (JavaScript가 채워줍니다) -->
+        <div id="header-info">
+            <div class="header-item date-time"><div class="header-label">오늘 날짜</div><div class="header-value-box" id="today-date-display">...</div></div>
+            <div class="header-item credit-score"><div class="header-label">⭐ 나의 신용등급</div><div class="header-value-box"><span id="credit-score-display">...</span></div></div>
+            <div class="header-item current-balance"><div class="header-label">현재 보유 햇살</div><div class="header-value-box"><span id="current-balance-display">...</span></div></div>
+        </div>
+
+        <div class="content-container">
+            <h2>⭐ <span class="highlight" id="student-name-display">...</span>님의 신용 내역 ⭐</h2>
+
+            <!-- 차트가 그려질 영역 -->
+            <div class="credit-chart-container">
+                <canvas id="creditScoreChart"></canvas>
+            </div>
+
+            <!-- 신용 변동 기록 섹션 -->
+            <div class="credit-log-section">
+                <h3>신용 변동 기록</h3>
+                <!-- 월별 필터 버튼이 들어올 자리 -->
+                <div id="month-filter-buttons" class="month-filter-buttons"></div>
+                
+                <!-- 신용 기록 테이블 -->
+                <table class="credit-log-table">
+                    <thead>
+                        <tr>
+                            <th>순번</th><th>기준일</th><th>제출물</th><th>결과</th><th>변동</th><th>누적점수</th>
+                        </tr>
+                    </thead>
+                    <!-- JavaScript가 여기에 기록(tr)을 채워넣을 겁니다 -->
+                    <tbody id="credit-log-body"></tbody>
+                </table>
+            </div>
+            <button id="back-to-dashboard" class="action-button">메인으로 돌아가기</button>
+            <button id="logout-button" class="action-button logout-button">로그아웃</button>
+        </div>
+    </div>
+    
+    <!-- 신용 페이지 전용 JavaScript 파일을 연결합니다 -->
+    <script src="/js/credit.js"></script>
+</body>
+</html>

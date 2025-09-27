@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <base target="_top">
+    <title>Tree Project - 나무은행</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <!-- 차트(Chart.js) 라이브러리를 불러옵니다 -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+</head>
+<body>
+    <div id="app-container">
+        <!-- 헤더 영역 (JavaScript가 채워줍니다) -->
+        <div id="header-info">
+            <div class="header-item date-time"><div class="header-label">오늘 날짜</div><div class="header-value-box" id="today-date-display">...</div></div>
+            <div class="header-item credit-score"><div class="header-label">⭐ 나의 신용등급</div><div class="header-value-box"><span id="credit-score-display">...</span></div></div>
+            <div class="header-item current-balance"><div class="header-label">현재 보유 햇살</div><div class="header-value-box"><span id="current-balance-display">...</span></div></div>
+        </div>
+
+        <!-- 메인 콘텐츠 컨테이너 -->
+        <div class="content-container">
+            <h2>🏦 <span class="highlight" id="student-name-display">...</span>님의 나무은행 🏦</h2>
+
+            <!-- 요약 섹션 -->
+            <div class="summary-section">
+                <div class="summary-item">
+                    <span class="label">총 받은 급여 (실수령액)</span>
+                    <span class="value" id="total-net-income">...</span>
+                </div>
+                <div class="summary-item">
+                    <span class="label">총 지출 햇살 (소비+벌금)</span>
+                    <span class="value spent" id="total-spending">...</span>
+                </div>
+                <div class="summary-item">
+                    <span class="label">총 저축 원금 (예금중+만기)</span>
+                    <span class="value" id="total-principal-saved">...</span>
+                </div>
+                <div class="summary-item">
+                    <span class="label">총 받은 이자 (만기지급완료)</span>
+                    <span class="value interest-value" id="total-interest-earned">...</span>
+                </div>
+            </div>
+
+            <!-- 차트 컨테이너 -->
+            <div class="chart-container">
+                <canvas id="summaryChart"></canvas>
+            </div>
+
+            <button id="go-to-apply-savings" class="action-button" style="background-color: #4CAF50; color: white; margin-bottom: 30px;">☀️ 햇살 저축하러 가기</button>
+
+            <!-- 저축 목록 섹션 -->
+            <div class="savings-section">
+                <h3>나의 저축 목록</h3>
+                <!-- JavaScript가 이 ul 안에 목록을 채워넣을 겁니다 -->
+                <ul id="savings-list" class="savings-list">
+                    <!-- 예시: <p class="no-savings">현재 저축 중인 내역이 없습니다.</p> -->
+                </ul>
+            </div>
+
+            <!-- 버튼 영역 -->
+            <button id="back-to-dashboard" class="action-button">메인으로 돌아가기</button>
+            <button id="logout-button" class="action-button">로그아웃</button>
+        </div>
+    </div>
+    
+    <!-- 은행 페이지 전용 JavaScript 파일을 연결합니다 -->
+    <script src="/js/bank.js"></script>
+</body>
+</html>

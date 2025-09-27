@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <base target="_top">
+    <title>Tree Project - 소비내역</title>
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+    <div id="app-container">
+        <!-- 헤더 영역 (JavaScript가 채워줍니다) -->
+        <div id="header-info">
+            <div class="header-item date-time"><div class="header-label">오늘 날짜</div><div class="header-value-box" id="today-date-display">...</div></div>
+            <div class="header-item credit-score"><div class="header-label">⭐ 나의 신용등급</div><div class="header-value-box"><span id="credit-score-display">...</span></div></div>
+            <div class="header-item current-balance"><div class="header-label">현재 보유 햇살</div><div class="header-value-box"><span id="current-balance-display">...</span></div></div>
+        </div>
+
+        <!-- 메인 콘텐츠 컨테이너 -->
+        <div class="content-container">
+            <h2>📊 <span class="highlight" id="student-name-display">...</span>님의 소비내역 📊</h2>
+            <div class="summary-section">
+                <div class="summary-item"><span class="label">총 받은 급여 (실수령액)</span><span class="value income" id="total-net-income">...</span></div>
+                <div class="summary-item"><span class="label">총 저축 금액</span><span class="value" id="total-savings">...</span></div>
+                <div class="summary-item"><span class="label">햇살마트 소비</span><span class="value spent" id="total-mart-spending">...</span></div>
+                <div class="summary-item"><span class="label">벌금</span><span class="value spent" id="total-fines">...</span></div>
+            </div>
+            <div class="transaction-section">
+                <h3>전체 거래 내역</h3>
+                <!-- 월별 필터 버튼이 들어올 자리 -->
+                <div id="month-filter-buttons" class="month-filter-buttons">
+                    <!-- JavaScript가 여기에 버튼들을 만들어 줄 겁니다. -->
+                </div>
+                
+                <!-- 거래 내역 테이블 -->
+                <table class="transaction-table">
+                    <thead>
+                        <tr>
+                            <th>날짜</th>
+                            <th>분류</th>
+                            <th>상세 내용</th>
+                            <th>금액</th>
+                            <th>잔액</th>
+                        </tr>
+                    </thead>
+                    <!-- JavaScript가 여기에 거래 내역(tr)을 채워넣을 겁니다 -->
+                    <tbody id="transaction-list-body">
+                        <!-- 예시: <tr><td colspan="5">데이터 로딩 중...</td></tr> -->
+                    </tbody>
+                </table>
+            </div>
+            <button id="back-to-dashboard" class="action-button">메인으로 돌아가기</button>
+            <button id="logout-button" class="action-button">로그아웃</button>
+        </div>
+    </div>
+    
+    <!-- 소비내역 페이지 전용 JavaScript 파일을 연결합니다 -->
+    <script src="/js/transactions.js"></script>
+</body>
+</html>

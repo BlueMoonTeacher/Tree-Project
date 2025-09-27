@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tree Project - 선생님 로그인</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <style>
+        /* teacher_login.html 페이지에만 적용되는 추가 스타일 */
+        .social-login-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none; /* 링크의 밑줄 제거 */
+            border: 1px solid #ddd;
+            transition: background-color 0.3s, box-shadow 0.2s;
+            box-sizing: border-box;
+        }
+        .social-login-btn:hover {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .social-login-btn img {
+            width: 24px;
+            height: 24px;
+            margin-right: 12px;
+        }
+        .google-login-btn {
+            background-color: #ffffff;
+            color: #333;
+        }
+        .google-login-btn:hover {
+            background-color: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+    <div id="app-container">
+        <div class="login-container" style="width: 400px;">
+            <div class="form-section" style="min-width: 300px; padding-left: 0; border-left: none;">
+                <h2>🌳 선생님 로그인 🌳</h2>
+                <p class="subtitle">Tree Project에 오신 것을 환영합니다.</p>
+
+                <!-- 구글 로그인 버튼 (가장 중요한 부분!) -->
+                <!-- 이 링크를 클릭하면, 서버의 /api/auth/google 경로로 이동하여 로그인 절차가 시작됩니다. -->
+                <a href="/api/auth/google" class="social-login-btn google-login-btn">
+                    <img src="https://developers.google.com/identity/images/g-logo.png" alt="Google logo">
+                    Google 계정으로 시작하기
+                </a>
+
+                <!-- (나중에 추가될 네이버 웨일 스페이스 버튼 예시) -->
+                <!-- 
+                <a href="/api/auth/naver" class="social-login-btn naver-login-btn">
+                    <img src="naver_logo.png" alt="Naver logo">
+                    네이버 웨일 스페이스로 시작하기
+                </a>
+                -->
+                
+                <div style="margin-top: 30px;">
+                    <a href="/" style="color: #555; font-size: 14px;">처음으로 돌아가기</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

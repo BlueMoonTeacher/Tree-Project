@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나무 - 선생님을 위한 새로운 학급 경영</title>
+    
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts for a clean, readable look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Apply the custom font to the entire page */
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+        /* Simple animation for hero section elements */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* Add delays for a staggered animation effect */
+        .delay-1 { animation-delay: 0.2s; }
+        .delay-2 { animation-delay: 0.4s; }
+        .delay-3 { animation-delay: 0.6s; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header Section -->
+    <header class="bg-white/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-10 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-green-600">
+                <span>🌳</span>
+                <span class="ml-2">나무</span>
+            </div>
+            <nav>
+                <!-- (수정!) 로그인 페이지로 링크 -->
+                <a href="/teacher-login" class="bg-yellow-400 hover:bg-yellow-500 text-white font-bold py-2 px-4 rounded-lg transition duration-300">
+                    로그인
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section: Main introduction -->
+        <section class="pt-32 pb-20 text-center bg-white">
+            <div class="container mx-auto px-6">
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-4 fade-in-up">
+                    선생님의 학급 경영,<br class="hidden md:block"> '나무'와 함께라면 쉬워져요.
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-6 fade-in-up delay-1">
+                    나무랄 데 없이 무럭무럭 자라는 아이들처럼,<br>우리 반의 건강한 경제 관념도 쑥쑥 키워주세요.
+                </p>
+                <p class="text-md text-gray-500 max-w-2xl mx-auto mb-8 fade-in-up delay-2">
+                    학생들 이름만 등록하면 우리 반만의 은행, 상점, 국세청이 만들어집니다.<br>
+                    선생님은 복잡한 관리 대신 아이들과의 소통에 더 집중할 수 있습니다.
+                </p>
+                <!-- (수정!) 로그인 페이지로 링크 -->
+                <a href="/teacher-login" class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 shadow-lg hover:shadow-xl transform hover:scale-105 fade-in-up delay-3">
+                    지금 바로 시작하기
+                </a>
+            </div>
+        </section>
+
+        <!-- Features Section: Highlighting key functionalities -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-800">'나무'의 특별한 기능</h2>
+                    <p class="text-gray-500 mt-2">학급 경제 시스템에 필요한 모든 것을 담았습니다.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <div class="text-4xl mb-4">⚙️</div>
+                        <h3 class="text-xl font-bold mb-2">간편한 학급 관리</h3>
+                        <p class="text-gray-600">학생 명단만으로 몇 분 안에 학급 세팅이 완료됩니다. 복잡한 과정 없이 바로 시작할 수 있어요.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <div class="text-4xl mb-4">🏦</div>
+                        <h3 class="text-xl font-bold mb-2">자동화된 경제 활동</h3>
+                        <p class="text-gray-600">은행 이자, 세금 납부, 벌금 부과 등 모든 경제 활동이 자동으로 계산되어 선생님의 부담을 덜어줍니다.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
+                        <div class="text-4xl mb-4">🎮</div>
+                        <h3 class="text-xl font-bold mb-2">재미있는 교육 경험</h3>
+                        <p class="text-gray-600">아이들이 신용등급, 건강 관리 등 사회의 기본 원리를 게임처럼 재미있게 배우며 자연스럽게 익힙니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Call to Action Section -->
+        <section class="bg-yellow-400 text-white">
+            <div class="container mx-auto px-6 py-16 text-center">
+                <h2 class="text-3xl font-bold mb-4">'나무'와 함께 즐거운 학급을 만들어보세요!</h2>
+                <p class="mb-8 max-w-xl mx-auto">아이들의 올바른 경제 관념과 사회성을 키우는 가장 확실한 방법, 지금 바로 경험해보세요.</p>
+                <!-- (수정!) 로그인 페이지로 링크 -->
+                <a href="/teacher-login" class="bg-white text-yellow-500 font-bold py-3 px-8 rounded-full text-lg transition duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+                    무료로 시작하기
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <div class="text-xl font-bold text-white mb-4">
+                <span>🌳</span>
+                <span class="ml-2">나무</span>
+            </div>
+            <p class="text-gray-400">&copy; 2025 Namu Platform. All Rights Reserved.</p>
+            <p class="text-gray-500 text-sm mt-2">선생님들의 행복한 학급 경영을 응원합니다.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

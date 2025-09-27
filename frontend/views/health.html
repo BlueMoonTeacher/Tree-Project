@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <base target="_top">
+    <title>Tree Project - 나의 건강</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+</head>
+<body>
+    <div id="app-container">
+        <!-- 헤더 영역 -->
+        <div id="header-info">
+            <div class="header-item date-time"><div class="header-label">오늘 날짜</div><div class="header-value-box" id="today-date-display">...</div></div>
+            <div class="header-item credit-score"><div class="header-label">⭐ 나의 신용등급</div><div class="header-value-box"><span id="credit-score-display">...</span></div></div>
+            <div class="header-item current-balance"><div class="header-label">현재 보유 햇살</div><div class="header-value-box"><span id="current-balance-display">...</span></div></div>
+        </div>
+
+        <div class="content-container">
+            <h2>🍎 <span class="highlight" id="student-name-display">...</span>님의 건강 🍎</h2>
+
+            <div class="meal-section">
+                <h3>오늘의 식단</h3>
+                <p class="meal-menu" id="today-meal-menu">식단 정보 로딩 중...</p>
+            </div>
+
+            <div class="statistics-section">
+                <h3>이번 주 나의 건강은?</h3>
+                <div class="chart-container-health">
+                    <canvas id="weeklyMealChart"></canvas>
+                </div>
+                <h3>나의 급식 통계</h3>
+                <div class="overall-stats">
+                    <p>나의 평균 급식 점수: <strong id="averageMealScore">계산 중...</strong></p>
+                </div>
+            </div>
+
+            <button id="back-to-dashboard" class="action-button">메인으로 돌아가기</button>
+            <button id="logout-button" class="action-button logout-button">로그아웃</button>
+        </div>
+    </div>
+    
+    <script src="/js/health.js"></script>
+</body>
+</html>

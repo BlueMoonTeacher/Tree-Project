@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나무 - 제출물 기록</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/submission_logger.css">
+</head>
+<body>
+     <!-- 헤더 영역 (js로 내용 채움) -->
+     <div id="header-container"></div>
+
+    <div class="content-container">
+        <button id="refresh-button" class="refresh-button" title="정보 새로고침">🔄</button>
+        <h2 id="logger-title">📊 제출물 기록하기 (...)</h2>
+
+        <!-- 학생 목록 -->
+        <div class="logger-section">
+            <h3>기록할 학생 선택:</h3>
+            <div id="student-list-container" class="student-list-container">
+                <!-- 학생 목록 버튼이 여기에 동적으로 추가됩니다. -->
+                <p>학생 목록을 불러오는 중입니다...</p>
+            </div>
+        </div>
+
+        <!-- 제출물 정보 입력 -->
+        <div class="rating-section">
+             <h3>제출 정보 입력:</h3>
+
+             <div class="date-option">
+                 <label for="submission-standard-date">제출 기준일:</label>
+                 <input type="date" id="submission-standard-date">
+             </div>
+
+             <div class="submission-options-grid">
+                 <div>
+                     <label for="submission-type">제출물 종류:</label>
+                     <select id="submission-type">
+                         <option value="">-- 제출물 선택 --</option>
+                         <!-- 옵션이 여기에 동적으로 추가됩니다. -->
+                     </select>
+                 </div>
+                 <div>
+                     <label for="submission-result">결과 (제출 상태):</label>
+                     <select id="submission-result">
+                         <option value="">-- 결과 선택 --</option>
+                          <!-- 옵션이 여기에 동적으로 추가됩니다. -->
+                     </select>
+                 </div>
+             </div>
+             <div>
+                 <label for="remarks">비고 (선택 사항):</label>
+                 <textarea id="remarks" placeholder="특이사항이 있다면 입력하세요."></textarea>
+             </div>
+
+             <div class="meal-log-button-container">
+                 <button id="save-submission-log" class="action-button">기록 저장</button>
+                 <button id="edit-submission-log" class="action-button" style="display: none;">기록 수정</button>
+             </div>
+             <p id="submission-log-status"></p>
+        </div>
+
+        <button id="back-to-dashboard" class="action-button">메인으로 돌아가기</button>
+        <button id="logout-button" class="action-button logout-button">로그아웃</button>
+    </div>
+
+    <script src="/js/submission_logger.js"></script>
+</body>
+</html>
